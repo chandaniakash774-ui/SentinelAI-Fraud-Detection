@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+scikit-learn
+xgboost
+imbalanced-learn
+evidently
+pandas
+jupyter
+joblib
